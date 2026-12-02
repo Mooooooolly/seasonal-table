@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:16:50.976392+00:00",
+  "generated_at": "2026-12-02T04:27:53.191608+00:00",
   "recipes": [
     {
       "id": "R01",
@@ -706,7 +706,7 @@
       "id": "R21",
       "name": "腐乾西蘭花",
       "main_group": "青花菜",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "未標示",
       "equipment": [
         "炒鍋",
@@ -746,7 +746,7 @@
       "id": "R22",
       "name": "蒜香烤青花菜",
       "main_group": "青花菜",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "未標示",
       "equipment": [
         "烤箱"
