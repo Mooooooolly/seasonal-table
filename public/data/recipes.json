@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:24:02.26897+00:00",
+  "generated_at": "2026-12-07T20:47:08.842918+00:00",
   "recipes": [
     {
       "id": "R01",
@@ -609,7 +609,7 @@
       "id": "R18",
       "name": "沖繩風絲瓜豬肉味噌湯",
       "main_group": "絲瓜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "2人份",
       "equipment": [
         "湯鍋"
@@ -945,7 +945,7 @@
       "id": "R28",
       "name": "洋蔥炒蛋",
       "main_group": "洋蔥",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "未標示",
       "equipment": [
         "炒鍋"
@@ -969,7 +969,7 @@
       "id": "R29",
       "name": "洋蔥荷包蛋",
       "main_group": "洋蔥",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "未標示",
       "equipment": [
         "炒鍋"
