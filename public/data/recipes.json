@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T20:47:08.842918+00:00",
+  "generated_at": "2026-12-08T19:33:21.294292+00:00",
   "recipes": [
     {
       "id": "R01",
       "name": "電鍋高麗菜飯",
       "main_group": "高麗菜",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "3–4人份",
       "equipment": [
         "電鍋",
@@ -55,7 +55,7 @@
       "id": "R02",
       "name": "鹽昆布高麗菜（涼拌小菜）",
       "main_group": "高麗菜",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "未標示（小菜，冷藏可放 2–3 天）",
       "equipment": [
         "湯鍋"
@@ -775,7 +775,7 @@
       "id": "R23",
       "name": "滑嫩番茄炒蛋",
       "main_group": "番茄",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "3–4人份",
       "equipment": [
         "炒鍋"
@@ -799,7 +799,7 @@
       "id": "R24",
       "name": "紅蘿蔔番茄通心粉",
       "main_group": "紅蘿蔔",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "未標示",
       "equipment": [
         "炒鍋"
@@ -843,7 +843,7 @@
       "id": "R25",
       "name": "減鹽番茄燴飯",
       "main_group": "番茄",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "1人份",
       "equipment": [
         "炒鍋"
@@ -887,7 +887,7 @@
       "id": "R26",
       "name": "番茄蛋花湯(加小白菜)",
       "main_group": "番茄",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "未標示",
       "equipment": [
         "湯鍋"
