@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:54:19.751663+00:00",
+  "generated_at": "2026-12-28T17:47:47.727747+00:00",
   "recipes": [
     {
       "id": "R01",
@@ -128,7 +128,7 @@
       "id": "R04",
       "name": "白蘿蔔魚片湯",
       "main_group": "白蘿蔔",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "4人份",
       "equipment": [
         "炒鍋",
@@ -163,7 +163,7 @@
       "id": "R05",
       "name": "清炒香菇大白菜",
       "main_group": "大白菜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "未標示",
       "equipment": [
         "炒鍋"
@@ -192,7 +192,7 @@
       "id": "R06",
       "name": "豆腐白菜滷",
       "main_group": "大白菜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "未標示（份量看起來是多人份）",
       "equipment": [
         "炒鍋",
@@ -609,7 +609,7 @@
       "id": "R18",
       "name": "沖繩風絲瓜豬肉味噌湯",
       "main_group": "絲瓜",
-      "is_season": false,
+      "is_season": true,
       "servings_text": "2人份",
       "equipment": [
         "湯鍋"
@@ -648,7 +648,7 @@
       "id": "R19",
       "name": "奶油地瓜飯",
       "main_group": "地瓜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "未標示（用 2 杯米）",
       "equipment": [
         "電鍋"
@@ -677,7 +677,7 @@
       "id": "R20",
       "name": "黑糖薑汁地瓜湯",
       "main_group": "地瓜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "未標示",
       "equipment": [
         "電鍋"
