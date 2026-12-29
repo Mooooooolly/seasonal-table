@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:47:47.727747+00:00",
+  "generated_at": "2026-12-29T15:47:33.808508+00:00",
   "recipes": [
     {
       "id": "R01",
@@ -609,7 +609,7 @@
       "id": "R18",
       "name": "沖繩風絲瓜豬肉味噌湯",
       "main_group": "絲瓜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "2人份",
       "equipment": [
         "湯鍋"
@@ -706,7 +706,7 @@
       "id": "R21",
       "name": "腐乾西蘭花",
       "main_group": "青花菜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "未標示",
       "equipment": [
         "炒鍋",
@@ -746,7 +746,7 @@
       "id": "R22",
       "name": "蒜香烤青花菜",
       "main_group": "青花菜",
-      "is_season": true,
+      "is_season": false,
       "servings_text": "未標示",
       "equipment": [
         "烤箱"
